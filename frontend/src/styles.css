@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  background: #f6f2ff;
+  color: #141414;
+  font-family: Verdana, Arial, sans-serif;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 16px 60px;
+}
+
+h1 {
+  font-family: 'Courier New', monospace;
+  font-size: 36px;
+  margin: 0 0 20px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.form input {
+  flex: 1;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 8px 10px;
+  border: 2px solid #141414;
+  border-radius: 0;
+  background: #fff;
+}
+
+button {
+  cursor: pointer;
+}
+
+.form button {
+  font-weight: bold;
+  background: #ffd23f;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 2px solid #141414;
+}
+
+th {
+  text-align: left;
+  color: #fff;
+  background: #141414;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #141414;
+}
+
+.status {
+  font-weight: bold;
+  padding: 4px 8px;
+}
+
+.new {
+  background: #bcd9ff;
+}
+
+.in_progress {
+  background: #ffe08a;
+}
+
+.done {
+  background: #a8ecc4;
+}
+
+.delete {
+  padding: 4px 10px;
+}
+
+.delete:hover {
+  background: #ff7aa8;
+}
+
+.error {
+  padding: 10px;
+  background: #ff7aa8;
+  border: 2px solid #141414;
+}
+
+.empty {
+  text-align: center;
+  padding: 20px;
+  background: #fff;
+  border: 2px dashed #141414;
+}
+
+@media (max-width: 700px) {
+  .form {
+    flex-direction: column;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
